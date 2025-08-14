@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIA-lang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #ffffff;
+      color: #000000;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 3rem 1rem;
+    }
+    header img {
+      max-width: 150px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 1rem 0 0.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #777777;
+    }
+    section {
+      max-width: 800px;
+      margin: auto;
+      padding: 2rem 1rem;
+    }
+    code, pre {
+      font-family: 'Fira Code', monospace;
+      background: #f2f2f2;
+      padding: 1rem;
+      border-radius: 8px;
+      display: block;
+      overflow-x: auto;
+    }
+    a.button {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      background: #ff6f61;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a.button:hover {
+      background: #e85b50;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="./logo.png" alt="LIA-lang Logo" />
+    <h1>The LIA Programming Language</h1>
+    <p>Lawtro's Interpreted and Assembled Programming Language</p>
+    <a class="button" href="https://github.com/Lawtro37/The-LIA-Programming-Language-Specification" target="_blank">View on GitHub</a>
+  </header>
+
+  <section>
+    <h2>Why LIA-lang?</h2>
+    <p>
+      LIA-lang is a hybrid compiled-interpreted language written in rust with a rule-based optimizer
+      and validator, designed for making desktop applications quickly and easily without limiting flexibility.
+    </p>
+    <p>
+        LIA-lang is still in development, but we are actively working on new features and improvements.
+        LIA will be released as an open-source project. However, there is no current set release date.
+        The LIA specification can be found at <a href="https://lia-specs.lawtrostudios.com" target="_blank">lia-specs.lawtrostudios.com</a>
+    </p>
+  </section>
+
+  <section>
+    <h2>Example</h2>
+    <pre><code>// Simple calculator in LIA-lang
+function int add(int a, int b) {
+    return a + b
+}
+
+let int x = 10
+let int y = 5
+let int result = add(x, y)
+
+print("Result: " + string(result))  
+free(result)
+exit(0)
+</code></pre>
+  </section>
+
+  <section>
+    <h2>Join the Project</h2>
+    <p>
+      We welcome contributors of all skill levels! Whether you want to work on the interpreter, assembler,
+      standard library, or documentation/specification, there’s a place for you.
+    </p>
+    <!-- <a class="button" href="https://discord.gg/yourinvite" target="_blank">Join our Discord</a> -->
+  </section>
+
+  <footer>
+    &copy; 2025 The LIA Programming Language - Lawton "Lawtro" Kelly.
+  </footer>
+</body>
+</html>
